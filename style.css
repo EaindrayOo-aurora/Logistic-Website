@@ -1,0 +1,258 @@
+/* ===== RESET ===== */
+* {
+  box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  min-height: 100vh;
+  background: url("images/bg.avif") center / cover no-repeat fixed;
+  position: relative;
+}
+
+/* BLUR OVERLAY */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  
+  z-index: 0;
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+
+}
+
+/* ===== WRAPPER ===== */
+.auth-wrapper {
+  max-width: 960px;
+  margin: auto;
+  display: flex;
+  border-radius: 20px;
+  border: #5061b4 solid 1px ;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0,0,0,.4);
+  
+}
+
+/* ===== LEFT PANEL ===== */
+.auth-left {
+  flex: 1;
+  padding: 45px;
+  background: linear-gradient(135deg, #6299d1, #a9c7e6);
+  color: #121010;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.auth-left img {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.auth-left h1 {
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.auth-left p {
+  margin-top: 12px;
+  opacity: 0.95;
+  line-height: 1.6;
+}
+
+/* ===== RIGHT PANEL ===== */
+.auth-right {
+  flex: 1;
+  padding: 35px;
+  backdrop-filter: blur(70px);
+  color: #f8f8f9;
+}
+
+/* ===== FORM ===== */
+.auth-right h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.form-label {
+  color: #f8fafc;
+  font-weight: 400;
+}
+
+.input-group-text {
+  background: transparent;
+  border-right: 0;
+  
+}
+
+.form-control {
+  background: transparent;
+  border-left: 0;
+  color: #f8fafc;
+}
+
+.form-control::placeholder {
+  color: #ffffff;
+}
+
+.form-control:focus {
+  background: transparent;
+  box-shadow: none;
+  border-color: #0ea5e9;
+}
+
+/* ===== BUTTON ===== */
+.btn-primary {
+  background: #2da8b1;
+  border: none;
+  font-weight: 600;
+  padding: 11px;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #72b0b4;
+}
+
+/* ===== TEXT & RULES ===== */
+.rule {
+  font-size: 0.85em;
+  opacity: 0.85;
+}
+
+.rule.good { color: #22c55e; }
+.rule.bad  { color: #d3b3b3; }
+
+.form-text {
+  display: none;
+}
+
+a {
+  color: #4cf6d4;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===== ALERT ===== */
+.alert {
+  font-size: 0.9em;
+}
+
+/* ===== ANIMATION ===== */
+
+
+/* ===== RESPONSIVE ===== */
+
+
+/* ===== GOOGLE FONT (PROFESSIONAL + ELEGANT) ===== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&display=swap');
+
+
+
+/* ===== WELCOME TEXT ===== */
+.welcome-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.welcome-text {
+  text-align: center;
+  line-height: 1.7;
+  opacity: 0.95;
+}
+
+/* ===== SMALLER REGISTER FORM ===== */
+.auth-right form {
+  max-width: 380px;
+  margin: auto;
+}
+
+/* ===== INPUT ICON STYLE ===== */
+.input-group-text {
+  background: transparent;
+  border-right: 0;
+  color: #f4f7fa;
+}
+
+.form-control {
+  background: transparent;
+  border-left: 0;
+  color: #f8fafc;
+}
+
+/* ===== SUMMARIZED RULES ===== */
+.password-summary {
+  font-size: 0.85em;
+  opacity: 0.85;
+  margin-top: 6px;
+}
+
+/* ===== ERROR BOX ===== */
+.error-box {
+  display: none;
+  background: rgba(218, 126, 126, 0.9);
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 0.85em;
+  margin-top: 5px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+/* ===== MOBILE RESPONSIVE FIX ===== */
+@media (max-width: 768px) {
+
+  body {
+    align-items: flex-start !important;
+  }
+
+  .auth-wrapper {
+    flex-direction: column;   /* stack vertically */
+    border-radius: 14px;
+  }
+
+  /* LEFT PANEL ON TOP */
+  .auth-left {
+    order: 1;
+    padding: 30px 20px;
+  }
+
+  .auth-left img {
+    width: 110px;
+  }
+
+  .auth-left h1,
+  .welcome-title {
+    font-size: 22px;
+  }
+
+  .auth-left p,
+  .welcome-text {
+    font-size: 0.95rem;
+  }
+
+  /* FORM BELOW */
+  .auth-right {
+    order: 2;
+    padding: 25px 20px;
+  }
+
+  /* FORM WIDTH */
+  .auth-right form {
+    max-width: 100%;
+  }
+}
